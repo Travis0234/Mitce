@@ -20,7 +20,7 @@
 * **官网：** [Mitce - Register](https://mitce.io/aff.php?aff=32878)
 * **我的邀请码：** [https://dub.sh/Bg7JCNz](https://dub.sh/Bg7JCNz)
 * **行业地位：** **非常便宜的直连机场**，用户很多，也是非常出名的一家！价格门槛很低，**轻度使用、日常上网很划算**！线路是**直连**架构，不是顶级专线，晚高峰和特殊时期的稳定性会比专线弱一些；适合**预算有限、追求性价比**的朋友。
-* **博客评测：** [{直连} Mitce 低价直连机场](https://travisblog.qzz.io/article/mitce-review)
+* 🎁 最新优惠码与测速见博客评测：[{直连} Mitce 低价直连机场](https://travisblog.qzz.io/article/mitce-review)
 
 ---
 

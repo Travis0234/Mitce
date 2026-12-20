@@ -10,9 +10,9 @@
 
 ### 📖 品牌介绍
 * **官方名称：** Mitce
-* **官网：** [官网](https://mitce.io/aff.php?aff=32878)
-* **邀请码：** [邀请码](https://go.travisbreaker34.dpdns.org/mitce)
-* **备用链接：** [备用链接](https://dub.sh/Bg7JCNz)
+* **官网：** [Mitce - 注册](https://mitce.io/aff.php?aff=32878)
+* **邀请码：** [使用邀请码注册Mitce机场](https://go.travisbreaker34.dpdns.org/mitce)
+* **备用链接：** [dub.sh/Bg7JCNz](https://dub.sh/Bg7JCNz)
 * **行业地位：** **非常便宜的直连机场**，用户很多，也是非常出名的一家！价格门槛很低，**轻度使用、日常上网很划算**！线路是**直连**架构，不是顶级专线，晚高峰和特殊时期的稳定性会比专线弱一些；适合**预算有限、追求性价比**的朋友。
 * 🎁 最新优惠码与测速见博客评测：[{直连} Mitce 低价直连机场](https://travisblog.qzz.io/article/mitce-review)
 
